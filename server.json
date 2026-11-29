@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JuicyKebab/amiowed-mcp",
-  "description": "Check EU261 / UK261 flight delay and cancellation compensation eligibility — jurisdiction, distance band and amount owed — via MCP.",
+  "description": "Check EU261/UK261 flight delay and cancellation compensation eligibility and amount owed.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/JuicyKebab/amiowed-mcp",
