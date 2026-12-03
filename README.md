@@ -1,5 +1,7 @@
 # AmIOwed MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/juicykebab/amiowed-mcp)](https://m8ven.ai/mcp/juicykebab/amiowed-mcp?s=readme)
+
 A hosted [Model Context Protocol](https://modelcontextprotocol.io/) server that lets AI assistants check flight-delay / cancellation compensation eligibility under **EU261** and **UK261** — jurisdiction, distance band, and the exact amount owed.
 
 Powered by [AmIOwed](https://amiowedcompensation.com) — the same regulation engine as the site's calculator, so the answer never diverges.
